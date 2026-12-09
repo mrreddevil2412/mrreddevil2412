@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="330" viewBox="0 0 460 330" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14">
+<defs>
+<filter id="g" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+<clipPath id="c0"><rect x="26" y="52" height="24" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.030;0.080;0.93;0.931;1" values="0;0;408;408;0;0"/></rect></clipPath>
+<clipPath id="c1"><rect x="26" y="76" height="24" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.085;0.135;0.93;0.931;1" values="0;0;408;408;0;0"/></rect></clipPath>
+<clipPath id="c2"><rect x="26" y="100" height="24" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.140;0.190;0.93;0.931;1" values="0;0;408;408;0;0"/></rect></clipPath>
+<clipPath id="c3"><rect x="26" y="124" height="24" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.195;0.244;0.93;0.931;1" values="0;0;408;408;0;0"/></rect></clipPath>
+<clipPath id="c4"><rect x="26" y="148" height="24" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.250;0.299;0.93;0.931;1" values="0;0;408;408;0;0"/></rect></clipPath>
+<clipPath id="c5"><rect x="26" y="172" height="24" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.305;0.355;0.93;0.931;1" values="0;0;408;408;0;0"/></rect></clipPath>
+<clipPath id="c6"><rect x="26" y="196" height="24" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.360;0.409;0.93;0.931;1" values="0;0;408;408;0;0"/></rect></clipPath>
+<clipPath id="c7"><rect x="26" y="220" height="24" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.415;0.465;0.93;0.931;1" values="0;0;408;408;0;0"/></rect></clipPath>
+<clipPath id="c8"><rect x="26" y="244" height="24" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.470;0.519;0.93;0.931;1" values="0;0;408;408;0;0"/></rect></clipPath>
+<clipPath id="c9"><rect x="26" y="268" height="24" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.525;0.575;0.93;0.931;1" values="0;0;408;408;0;0"/></rect></clipPath>
+</defs>
+<rect x="6" y="6" width="448" height="318" rx="14" fill="#8B5CF6" opacity=".35" filter="url(#g)"/>
+<rect x="1" y="1" width="458" height="328" rx="14" fill="#0d1117" stroke="#8B5CF6" stroke-width="1.5"/>
+<path d="M1 15a14 14 0 0 1 14-14h430a14 14 0 0 1 14 14v29H1z" fill="#161b22"/>
+<circle cx="26" cy="22" r="6" fill="#ff5f56"/>
+<circle cx="46" cy="22" r="6" fill="#ffbd2e"/>
+<circle cx="66" cy="22" r="6" fill="#27c93f"/>
+<text x="230.0" y="27" text-anchor="middle" fill="#8b949e" font-size="13">truong.dart — neon</text>
+<g clip-path="url(#c0)"><text x="26" y="70" xml:space="preserve"><tspan fill="#6E7681">// truong.dart</tspan></text></g>
+<g clip-path="url(#c1)"><text x="26" y="94" xml:space="preserve"><tspan fill="#FF2BD6">class </tspan><tspan fill="#A78BFA">Truong </tspan><tspan fill="#FF2BD6">extends </tspan><tspan fill="#A78BFA">Developer </tspan><tspan fill="#E6EDF3">{</tspan></text></g>
+<g clip-path="url(#c2)"><text x="26" y="118" xml:space="preserve"><tspan fill="#FF2BD6">  final </tspan><tspan fill="#E6EDF3">role </tspan><tspan fill="#E6EDF3">= </tspan><tspan fill="#00E5FF">'Full-stack &amp; Mobile'</tspan><tspan fill="#E6EDF3">;</tspan></text></g>
+<g clip-path="url(#c3)"><text x="26" y="142" xml:space="preserve"><tspan fill="#FF2BD6">  final </tspan><tspan fill="#E6EDF3">city </tspan><tspan fill="#E6EDF3">= </tspan><tspan fill="#00E5FF">'Hanoi, Vietnam'</tspan><tspan fill="#E6EDF3">;</tspan></text></g>
+<g clip-path="url(#c4)"><text x="26" y="166" xml:space="preserve"><tspan fill="#FF2BD6">  final </tspan><tspan fill="#E6EDF3">stack </tspan><tspan fill="#E6EDF3">= </tspan><tspan fill="#E6EDF3">[</tspan></text></g>
+<g clip-path="url(#c5)"><text x="26" y="190" xml:space="preserve"><tspan fill="#00E5FF">    'Flutter'</tspan><tspan fill="#E6EDF3">, </tspan><tspan fill="#00E5FF">'.NET'</tspan><tspan fill="#E6EDF3">, </tspan><tspan fill="#00E5FF">'Vue'</tspan><tspan fill="#E6EDF3">,</tspan></text></g>
+<g clip-path="url(#c6)"><text x="26" y="214" xml:space="preserve"><tspan fill="#00E5FF">    'PostgreSQL'</tspan><tspan fill="#E6EDF3">, </tspan><tspan fill="#00E5FF">'Redis'</tspan><tspan fill="#E6EDF3">, </tspan><tspan fill="#00E5FF">'Docker'</tspan><tspan fill="#E6EDF3">,</tspan></text></g>
+<g clip-path="url(#c7)"><text x="26" y="238" xml:space="preserve"><tspan fill="#E6EDF3">  ];</tspan></text></g>
+<g clip-path="url(#c8)"><text x="26" y="262" xml:space="preserve"><tspan fill="#E6EDF3">  </tspan><tspan fill="#A78BFA">String </tspan><tspan fill="#00E5FF">build</tspan><tspan fill="#E6EDF3">() =&gt; </tspan><tspan fill="#00E5FF">'websites &amp; SaaS'</tspan><tspan fill="#E6EDF3">;</tspan></text></g>
+<g clip-path="url(#c9)"><text x="26" y="286" xml:space="preserve"><tspan fill="#E6EDF3">}</tspan></text></g>
+</svg>
